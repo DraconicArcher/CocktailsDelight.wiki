@@ -18,6 +18,7 @@ The latest update includes Gin and Blue Curacao, and 15 drinks that can be made 
 
 ## The Grapes Update!
 Thanks to a wonderful patron, Cocktails Delight now comes with its own grapes! No need to worry anymore about finding a mod with grapes that suits you.
+
 ![Grapes](https://media.forgecdn.net/attachments/description/1198178/description_3f762d86-74f2-4e1d-b684-0f0db34a4178.png)
 
 # New Effects!
