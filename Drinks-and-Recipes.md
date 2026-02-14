@@ -66,19 +66,15 @@ Spirits are items (which are drinks in and of themselves) which are required to 
 # Mixers
 Mixers are non-fermented drinks required to make many cocktails. They are all made in the crafting grid except Grenadine, which requires the Cooking Pot from Farmer's Delight. Mixers in **bold** can be made using only this mod and its dependencies. Mixers in _italics_ can be made by adding only Froot Trees.
 
-* Apple Cider
-    - Apple
 * Cranberry Juice
-    - Cranberry
-* Rosewater
-    - Rose
-* Grenadine
-    - Pomegranate
+    - Cranberry x2, Bottle
+* _Grenadine_
+    - Water, Sugar, Any Berry, Pomegranate
 * Half & Half
     - Lemonade, Tea
-* Lemon-Lime
+* _Lemon-Lime_
     - Lemon Juice, Lime Juice
-* Tonic Water
+* **Tonic Water**
     - Water, Tree Bark, Sugar
 
 # Cocktails
