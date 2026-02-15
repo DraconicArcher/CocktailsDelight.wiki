@@ -78,7 +78,7 @@ Mixers are non-fermented drinks required to make many cocktails. They are all ma
     - Water, Tree Bark, Sugar
 
 # Cocktails
-Cocktails are the main focus of the mod— they are craftable drinks that give you several effects at once. Some drinks you can make using only this mod and its dependencies, Brewin' & Chewin' and Farmer's Delight. Others require one or more additional mods to provide the ingredients. You can find a list of where to find all of the additional ingredients [HERE]( )
+Cocktails are the main focus of the mod— they are craftable drinks that give you several effects at once. Some drinks you can make using only this mod and its dependencies, Brewin' & Chewin' and Farmer's Delight. Others require one or more additional mods to provide the ingredients. You can find a list of where to find all of the additional ingredients [HERE](https://github.com/DraconicArcher/CocktailsDelight/wiki/Where-to-find-ingredients).
 
 ## Base Cocktails
 These cocktails can be made with no additional mods.
@@ -125,7 +125,7 @@ These cocktails can be made with no additional mods.
     - Vodka, Kahlua, Espresso, Coffee Beans, Bottle x3
 
 ## Additional Cocktails
-These cocktails require additional dependencies. You can find a list of where to find all of the additional ingredients [HERE]( )
+These cocktails require additional dependencies. You can find a list of where to find all of the additional ingredients [HERE](https://github.com/DraconicArcher/CocktailsDelight/wiki/Where-to-find-ingredients).
 
 * Brass Monkey
     - Vodka, Kraken Rum, Orange Juice, Bottle x3
