@@ -7,7 +7,7 @@ Every drink in Cocktails Delight confers at least one status effect. Every alcoh
 No one seems to have identified what Intoxicated does. If you can figure it out, please let me know!
 
 # Positive Effects
-The majority of drink effects are positive. Most effects are conferred by the ingredients you use to make them, which vary depending on which mods are providing your ingredients. Eg. if you have Froot Trees installed anything you make using that mod's Blood Oranges will give you Health Boost, or if you have Fruits Delight installed anything you make using that mod's Oranges will give you Regeneration and Poison/Wither Immunity.
+The majority of drink effects are positive. Most effects are conferred by the ingredients you use to make them, which vary depending on which mods are providing your ingredients. Eg. if you have [Froot Trees](https://www.curseforge.com/minecraft/mc-mods/froot-trees) installed anything you make using that mod's Blood Oranges will give you Health Boost, or if you have [Fruits Delight](https://www.curseforge.com/minecraft/mc-mods/fruits-delight) installed anything you make using that mod's Oranges will give you Regeneration and Poison/Wither Immunity.
 
 Some of our drinks have their own unique effects:
 
