@@ -7,3 +7,5 @@ Find a description of the mod [here](https://github.com/DraconicArcher/Cocktails
 Find a list of drinks and their recipes [here](https://github.com/DraconicArcher/CocktailsDelight/wiki/Drinks-and-Recipes)
 
 Find a list of compatible mods for ingredients [here](https://github.com/DraconicArcher/CocktailsDelight/wiki/Where-to-find-ingredients)
+
+Find a list of unique drink effects [here](https://github.com/DraconicArcher/CocktailsDelight/wiki/Drink-Effects)
