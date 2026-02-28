@@ -7,19 +7,31 @@ Every drink in Cocktails Delight confers at least one status effect. Every alcoh
 No one seems to have identified what Intoxicated does. If you can figure it out, please let me know!
 
 # Positive Effects
-The majority of drink effects are positive. Most effects are conferred by the ingredients you use to make them, which vary depending on which mods are providing your ingredients. Eg. if you have Froot Trees installed anything you make using that mod's Blood Oranges will give you PLACEHOLDER, or if you have PLACEHOLDER installed anything you make using that mod's Oranges will give you PLACEHOLDER.
+The majority of drink effects are positive. Most effects are conferred by the ingredients you use to make them, which vary depending on which mods are providing your ingredients. Eg. if you have Froot Trees installed anything you make using that mod's Blood Oranges will give you Health Boost, or if you have Fruits Delight installed anything you make using that mod's Oranges will give you Regeneration and Poison/Wither Immunity.
 
 Some of our drinks have their own unique effects:
 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Arrow Looting (White Wine, Sweet Red Wine, Mulled Wine)
+     * Looting effect applies to Bows and Crossbows
+* Good Omen (Milk Stout)
+     * Removes Bad Omen, Weakness, and Slowness
+* Hurricane (Blue Curacao)
+     * +5% Damage, +10% in Rain, +25% in Thunderstorm
+* Invigoration (IPA)
+     * Removes Mining Fatigue, adds Saturation
+* Overdraw (Red Wine, Peach Wine)
+     * +10% Arrow Damage
+* Rush (Bock)
+     * +15% Movement Speed, +15% Attack Speed
+* Satiation (Cream Ale)
+     * Removes Hunger and Weakness
+* Spry (Porter)
+     * +15% Movement, +.5 Melee Damage
+* Stout (Stout)
+     * +2 Armor, +1 Knockback Resistance
+* Sweep (Pilsner)
+     * +15% Sweeping Damage
+* Vigor (Red Ale)
+     * +1 Heart of temporary Health, +.5 Melee Damage
+* Wisdom (Gin)
+     * x2 XP
