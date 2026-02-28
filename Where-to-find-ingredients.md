@@ -5,6 +5,7 @@ This is NOT a comprehensive list. Cocktails Delight uses [Tags] to identify ingr
 The Vanilla game provides a number of fruits that can be used to make drinks in Cocktails Delight.
 * Apples
 * Sweet Berries [Berry]
+* Glow Berries [Berry]
 
 ## Froot Trees
 I have a mod called [Froot Trees](https://github.com/DraconicArcher/CocktailsDelight/wiki/Drink-Effects) which was explicitly created to cover the majority of your fruit needs for making cocktails. It provides:
@@ -15,12 +16,65 @@ I have a mod called [Froot Trees](https://github.com/DraconicArcher/CocktailsDel
 * Coral Star Peaches
 * Purple Heart Pomegranates
 * Kwai Mai Lychee
+* Almonds [Nuts]
+* Coffee Cherries
+     * Raw Coffee Beans
+     * Roasted Coffee Beans
 
-## PLACEHOLDER
-* 
-* 
-* 
-* 
+## Fruits Delight
+* Orange [Citrus]
+* Lemon [Citrus]
+* Lychee
+* Peach
+* Pineapple
+* Cranberry [Berry]
+
+## Collector's Reap
+* Lime [Citrus]
+* Pomegranate
+
+## Hearth & Harvest
+* Green Grapes [Berry]
+* Red Grapes [Berry]
+* Raspberry [Berry]
+* Blueberry [Berry]
+
+## Expanded Delight
+* Cranberry [Berry]
+* Apple Juice
+
+## Pam's Harvestcraft
+* [Berries]
+     * Blackberry
+     * Blueberry
+     * Candleberry
+     * Huckleberry
+     * Mulberry
+     * Raspberry
+     * Strawberry
+     * Gooseberry
+     * Cranberry
+* Pineapple
+* Lemon [Citrus]
+* Orange [Citrus]
+* Peach
+* Coconut
+* Lime [Citrus]
+* Pomegranate
+* Lychee
+* Green Grapes
+* Red Grapes
+
+## Croptopia
+* [Berries]
+     * Blackberry
+     * Blueberry
+     * Cranberry
+     * Elderberry
+     * Raspberry
+     * Strawberry
+* Pineapple
+
 
 # Vegetables & Seasonings
 ## Vanilla
