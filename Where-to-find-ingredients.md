@@ -2,7 +2,7 @@ This is NOT a comprehensive list. Cocktails Delight uses [Tags] to identify ingr
 
 # Fruits
 ## Vanilla
-The Vanilla game provides a number of fruits that can be used to make drinks in Cocktails Delight.
+The Vanilla game provides some of fruits that can be used to make drinks in Cocktails Delight.
 * Apples
 * Sweet Berries [Berry]
 * Glow Berries [Berry]
@@ -16,10 +16,6 @@ I have a mod called [Froot Trees](https://github.com/DraconicArcher/CocktailsDel
 * Coral Star Peaches
 * Purple Heart Pomegranates
 * Kwai Mai Lychee
-* Almonds [Nuts]
-* Coffee Cherries
-     * Raw Coffee Beans
-     * Roasted Coffee Beans
 
 ## Fruits Delight
 * Orange [Citrus]
@@ -54,6 +50,7 @@ I have a mod called [Froot Trees](https://github.com/DraconicArcher/CocktailsDel
      * Strawberry
      * Gooseberry
      * Cranberry
+     * Juniper
 * Pineapple
 * Lemon [Citrus]
 * Orange [Citrus]
@@ -74,29 +71,121 @@ I have a mod called [Froot Trees](https://github.com/DraconicArcher/CocktailsDel
      * Raspberry
      * Strawberry
 * Pineapple
+* Coconut
+* Grapefruit [Citrus]
+* Lemon [Citrus]
+* Lime [Citrus]
+* Orange [Citrus]
+* Peach
+* Plum
 
+## Extra Delight
+* Lemon [Citrus]
+* Lime [Citrus]
+* Orange [Citrus]
 
 # Vegetables & Seasonings
 ## Vanilla
 The Vanilla game provides a number of vegetables and other plants that can be used to make drinks in Cocktails Delight.
-* 
-* 
-* 
-* 
+* Cocoa Beans
+* Potato
+* Sugar Cane
+* Wheat
 
-## PLACEHOLDER
-* 
-* 
-* 
-* 
+## Froot Trees
+* Almonds [Nuts]
+* Coffee Cherries
+     * Raw Coffee Beans
+     * Roasted Coffee Beans
+
+## Cultural Delights
+* Corn
+* Tentacles
+
+## Hearth & Harvest
+* Corn (1.21.1 only)
+* Salt
+* Peanuts [Nuts]
+
+## Peruvian Delight
+* Aji Amarillo [Chili Pepper]
+* Tentacles
+
+## Expanded Delight
+* [Chili Pepper]
+* Peanuts [Nuts]
+* Salt
+
+## Pam's Harvestcraft
+* Cinnamon [Mulling Spice]
+* Nutmeg [Mulling Spice]
+* [Chili Pepper]
+* Corn
+* Soybean
+     * Soy Milk [Milk]
+* Coffee Beans
+* Tea Leaf
+* [Nuts]
+     * Peanuts
+     * Almond
+     * Cashew
+     * Chestnut
+     * Hazelnut
+     * Pecan
+     * Pistachio
+     * Water Chestnut
+     * Walnut
+
+## Croptopia
+* Chile Pepper [Chili Pepper]
+* Soybean
+     * Soy Milk [Milk]
+* Coffee Beans
+* Tea Leaves
+* Nutmeg [Mulling Spice]
+* [Nuts]
+     * Peanuts
+     * Almond
+     * Cashew
+     * Pecan
+     * Walnut
+
+## Extra Delight
+* Corn
+* Mint
+* Chili [Chili Pepper]
+* Cinnamon [Mulling Spice]
+* Peanut [Nuts]
+* Hazelnut [Nuts]
+* Coffee
+* Soybean
+     * Soy Milk [Milk]
+
+## Ecologics
+* Acorns [Nuts]
+* Walnuts [Nuts]
+
+## Neopolitan
+* Mint
+
+## Born In Chaos
+* Mint
+
+## Vegan Delight
+* Salt
+* Soybean
+     * Soy Milk [Milk]
+
+## Collector's Reap
+* Tentacles
 
 ## My Upcoming Spices Mod
 I am currently working on a mod that will provide a variety of vegetables and spices to cover almost everything else you need to make the drinks in Cocktails Delight that isn't already covered by Froot Trees. When it's complete, it will include:
-* Chile Peppers
+* Chile Peppers [Chili Peppers]
 * Corn
 * Coconuts
-* Allspice
-* Cranberries
+* Allspice [Mulling Spice]
+* Cranberries [Berry]
 * Curry Leaves
 * Mint
 * Pineapple
