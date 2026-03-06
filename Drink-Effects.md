@@ -17,8 +17,6 @@ Some of our drinks have their own unique effects:
      * Removes Bad Omen, Weakness, and Slowness
 * Hurricane (Blue Curacao)
      * +5% Damage, +10% in Rain, +25% in Thunderstorm
-* Invigoration (IPA)
-     * Removes Mining Fatigue, adds Saturation
 * Overdraw (Red Wine, Peach Wine)
      * +10% Arrow Damage
 * Rush (Bock)
@@ -33,5 +31,7 @@ Some of our drinks have their own unique effects:
      * +15% Sweeping Damage
 * Vigor (Red Ale)
      * +1 Heart of temporary Health, +.5 Melee Damage
+* Vivacity (IPA)
+     * Removes Mining Fatigue, adds Saturation
 * Wisdom (Gin)
      * x2 XP
